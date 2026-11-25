@@ -1,0 +1,473 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Wembley Stadium Events</title>
+  <style>
+    :root {
+      --bg: #f8fafc;
+      --surface: #ffffff;
+      --text: #0f172a;
+      --muted: #475569;
+      --border: #e2e8f0;
+      --accent: #b91c1c;
+      --accent-hover: #991b1b;
+      --pill-bg: #f1f5f9;
+      --soldout-bg: #fee2e2;
+      --soldout-text: #991b1b;
+    }
+    @media (prefers-color-scheme: dark) {
+      :root {
+        --bg: #0b1120;
+        --surface: #111827;
+        --text: #f8fafc;
+        --muted: #94a3b8;
+        --border: #1e293b;
+        --accent: #ef4444;
+        --accent-hover: #dc2626;
+        --pill-bg: #1e293b;
+        --soldout-bg: #450a0a;
+        --soldout-text: #fca5a5;
+      }
+    }
+    * { box-sizing: border-box; }
+    body {
+      margin: 0;
+      font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, Helvetica, Arial, sans-serif;
+      background: var(--bg);
+      color: var(--text);
+      line-height: 1.5;
+      padding: 2rem 1rem 4rem;
+    }
+    main {
+      max-width: 780px;
+      margin: 0 auto;
+    }
+    .hero {
+      background: var(--surface);
+      border: 1px solid var(--border);
+      border-radius: 16px;
+      padding: 1.75rem;
+      margin-bottom: 1.5rem;
+    }
+    h1 {
+      margin: 0 0 0.5rem;
+      font-size: 1.75rem;
+      letter-spacing: -0.02em;
+    }
+    .subtitle {
+      margin: 0 0 1.25rem;
+      color: var(--muted);
+    }
+    .actions {
+      display: flex;
+      flex-wrap: wrap;
+      gap: 0.75rem;
+      margin-bottom: 1.25rem;
+    }
+    .btn {
+      display: inline-flex;
+      align-items: center;
+      justify-content: center;
+      padding: 0.65rem 1.1rem;
+      border-radius: 10px;
+      font-weight: 600;
+      font-size: 0.95rem;
+      text-decoration: none;
+      border: 1px solid var(--border);
+      background: var(--surface);
+      color: var(--text);
+      cursor: pointer;
+      transition: background 0.15s ease, border-color 0.15s ease;
+    }
+    .btn:hover {
+      background: var(--pill-bg);
+    }
+    .btn-primary {
+      background: var(--accent);
+      border-color: var(--accent);
+      color: #ffffff;
+    }
+    .btn-primary:hover {
+      background: var(--accent-hover);
+      border-color: var(--accent-hover);
+    }
+    .url-box {
+      display: flex;
+      gap: 0.5rem;
+      align-items: center;
+      background: var(--pill-bg);
+      border: 1px solid var(--border);
+      border-radius: 10px;
+      padding: 0.5rem 0.75rem;
+      font-size: 0.85rem;
+    }
+    .url-box code {
+      flex: 1;
+      overflow-x: auto;
+      white-space: nowrap;
+      color: var(--text);
+    }
+    .meta {
+      margin-top: 1rem;
+      font-size: 0.85rem;
+      color: var(--muted);
+      display: flex;
+      flex-wrap: wrap;
+      gap: 1rem;
+    }
+    .card {
+      background: var(--surface);
+      border: 1px solid var(--border);
+      border-radius: 16px;
+      padding: 1.5rem 1.75rem;
+    }
+    .card h2 {
+      margin: 0 0 1rem;
+      font-size: 1.2rem;
+    }
+    ul.events {
+      list-style: none;
+      padding: 0;
+      margin: 0;
+    }
+    ul.events li {
+      display: grid;
+      grid-template-columns: 165px 1fr;
+      gap: 1rem;
+      padding: 0.9rem 0;
+      border-top: 1px solid var(--border);
+    }
+    ul.events li:first-child {
+      border-top: none;
+      padding-top: 0;
+    }
+    .event-date {
+      display: flex;
+      flex-direction: column;
+      gap: 0.25rem;
+      align-items: flex-start;
+    }
+    .date-main {
+      font-weight: 600;
+      font-size: 0.92rem;
+    }
+    .time-pill, .badge {
+      display: inline-block;
+      font-size: 0.75rem;
+      font-weight: 600;
+      padding: 0.15rem 0.5rem;
+      border-radius: 999px;
+      background: var(--pill-bg);
+      color: var(--muted);
+    }
+    .badge-soldout {
+      background: var(--soldout-bg);
+      color: var(--soldout-text);
+    }
+    .event-header {
+      display: flex;
+      flex-wrap: wrap;
+      align-items: center;
+      gap: 0.5rem;
+    }
+    .event-header a {
+      font-weight: 600;
+      color: var(--text);
+      text-decoration: none;
+    }
+    .event-header a:hover {
+      text-decoration: underline;
+    }
+    .event-desc {
+      margin: 0.3rem 0 0;
+      font-size: 0.9rem;
+      color: var(--muted);
+    }
+    footer {
+      margin-top: 1.5rem;
+      text-align: center;
+      font-size: 0.82rem;
+      color: var(--muted);
+    }
+    footer a { color: inherit; }
+    @media (max-width: 600px) {
+      ul.events li {
+        grid-template-columns: 1fr;
+        gap: 0.4rem;
+      }
+      .event-date {
+        flex-direction: row;
+        align-items: center;
+      }
+    }
+  </style>
+</head>
+<body>
+  <main>
+    <section class="hero">
+      <h1>Wembley Stadium Events</h1>
+      <p class="subtitle">
+        Auto-updating all-day calendar feed for events at Wembley Stadium.
+        Shows at the top of Apple Calendar, Google Calendar, and Outlook without blocking your availability.
+      </p>
+      <div class="actions">
+        <a id="apple-sub" class="btn btn-primary" href="wembley-events.ics">Subscribe in Apple Calendar</a>
+        <a id="google-sub" class="btn" href="wembley-events.ics" target="_blank" rel="noopener noreferrer">Add to Google Calendar</a>
+        <a class="btn" href="wembley-events.ics" download>Download .ics</a>
+      </div>
+      <div class="url-box">
+        <code id="feed-url">wembley-events.ics</code>
+        <button id="copy-btn" class="btn" type="button" style="padding: 0.35rem 0.7rem; font-size: 0.82rem;">Copy URL</button>
+      </div>
+      <div class="meta">
+        <span>Upcoming: <strong>15</strong></span>
+        <span>Archived past events: <strong>0</strong></span>
+        <span>Last event change: <strong>2026-11-25 23:15:54 UTC</strong></span>
+      </div>
+    </section>
+
+    <section class="card">
+      <h2>Upcoming Events</h2>
+      <ul class="events">
+          <li>
+            <div class="event-date">
+              <span class="date-main">Sat, 05 Dec 2026</span>
+              <span class="time-pill">17:30</span>
+            </div>
+            <div class="event-body">
+              <div class="event-header">
+                <a href="https://www.wembleystadium.com/events/2026/England-Women-v-Ukraine" target="_blank" rel="noopener noreferrer">England v Ukraine</a>
+                <span class="badge">Football</span>
+                
+              </div>
+              <p class="event-desc">The 2025 European champions will meet Ukraine under the arch on Saturday 5 December 2026</p>
+            </div>
+          </li>
+          <li>
+            <div class="event-date">
+              <span class="date-main">Sun, 21 Mar 2027</span>
+              <span class="time-pill">TBC</span>
+            </div>
+            <div class="event-body">
+              <div class="event-header">
+                <a href="https://www.wembleystadium.com/events/2027/The-Carabao-Cup-Final-2027" target="_blank" rel="noopener noreferrer">The Carabao Cup Final</a>
+                <span class="badge">Football</span>
+                
+              </div>
+              <p class="event-desc">Who will lift the Carabao Cup at Wembley Stadium in 2027?</p>
+            </div>
+          </li>
+          <li>
+            <div class="event-date">
+              <span class="date-main">Tue, 30 Mar 2027</span>
+              <span class="time-pill">19:45</span>
+            </div>
+            <div class="event-body">
+              <div class="event-header">
+                <a href="https://www.wembleystadium.com/events/2027/England-v-Norway" target="_blank" rel="noopener noreferrer">England v Norway</a>
+                <span class="badge">Football</span>
+                
+              </div>
+              <p class="event-desc">England will play against Norway in the UEFA Nations League quarter-final</p>
+            </div>
+          </li>
+          <li>
+            <div class="event-date">
+              <span class="date-main">Fri, 18 Jun 2027</span>
+              <span class="time-pill">TBC</span>
+            </div>
+            <div class="event-body">
+              <div class="event-header">
+                <a href="https://www.wembleystadium.com/events/2027/Sam-Fender" target="_blank" rel="noopener noreferrer">Sam Fender</a>
+                <span class="badge">Concerts</span>
+                
+              </div>
+              <p class="event-desc">Proper Massive Stadium Tour &#x27;27</p>
+            </div>
+          </li>
+          <li>
+            <div class="event-date">
+              <span class="date-main">Sun, 20 Jun 2027</span>
+              <span class="time-pill">TBC</span>
+            </div>
+            <div class="event-body">
+              <div class="event-header">
+                <a href="https://www.wembleystadium.com/events/2027/Sam-Fender" target="_blank" rel="noopener noreferrer">Sam Fender</a>
+                <span class="badge">Concerts</span>
+                
+              </div>
+              <p class="event-desc">Proper Massive Stadium Tour &#x27;27</p>
+            </div>
+          </li>
+          <li>
+            <div class="event-date">
+              <span class="date-main">Sat, 03 Jul 2027</span>
+              <span class="time-pill">TBC</span>
+            </div>
+            <div class="event-body">
+              <div class="event-header">
+                <a href="https://www.wembleystadium.com/events/2027/Slipknot" target="_blank" rel="noopener noreferrer">Slipknot</a>
+                <span class="badge">Concerts</span>
+                
+              </div>
+              <p class="event-desc">(sic)est stadium tour</p>
+            </div>
+          </li>
+          <li>
+            <div class="event-date">
+              <span class="date-main">Fri, 23 Jul 2027</span>
+              <span class="time-pill">TBC</span>
+            </div>
+            <div class="event-body">
+              <div class="event-header">
+                <a href="https://www.wembleystadium.com/events/2027/Noah-Kahan" target="_blank" rel="noopener noreferrer">Noah Kahan</a>
+                <span class="badge">Concerts</span>
+                
+              </div>
+              <p class="event-desc">The Last of the Bugs World Tour</p>
+            </div>
+          </li>
+          <li>
+            <div class="event-date">
+              <span class="date-main">Sat, 24 Jul 2027</span>
+              <span class="time-pill">TBC</span>
+            </div>
+            <div class="event-body">
+              <div class="event-header">
+                <a href="https://www.wembleystadium.com/events/2027/Noah-Kahan" target="_blank" rel="noopener noreferrer">Noah Kahan</a>
+                <span class="badge">Concerts</span>
+                
+              </div>
+              <p class="event-desc">The Last of the Bugs World Tour</p>
+            </div>
+          </li>
+          <li>
+            <div class="event-date">
+              <span class="date-main">Sun, 25 Jul 2027</span>
+              <span class="time-pill">TBC</span>
+            </div>
+            <div class="event-body">
+              <div class="event-header">
+                <a href="https://www.wembleystadium.com/events/2027/Noah-Kahan" target="_blank" rel="noopener noreferrer">Noah Kahan</a>
+                <span class="badge">Concerts</span>
+                
+              </div>
+              <p class="event-desc">The Last of the Bugs World Tour</p>
+            </div>
+          </li>
+          <li>
+            <div class="event-date">
+              <span class="date-main">Wed, 25 Aug 2027</span>
+              <span class="time-pill">TBC</span>
+            </div>
+            <div class="event-body">
+              <div class="event-header">
+                <a href="https://www.wembleystadium.com/events/2027/Harry-Styles" target="_blank" rel="noopener noreferrer">Harry Styles</a>
+                <span class="badge">Concerts</span>
+                
+              </div>
+              <p class="event-desc">Together Together</p>
+            </div>
+          </li>
+          <li>
+            <div class="event-date">
+              <span class="date-main">Fri, 27 Aug 2027</span>
+              <span class="time-pill">TBC</span>
+            </div>
+            <div class="event-body">
+              <div class="event-header">
+                <a href="https://www.wembleystadium.com/events/2027/Harry-Styles" target="_blank" rel="noopener noreferrer">Harry Styles</a>
+                <span class="badge">Concerts</span>
+                
+              </div>
+              <p class="event-desc">Together Together</p>
+            </div>
+          </li>
+          <li>
+            <div class="event-date">
+              <span class="date-main">Sat, 28 Aug 2027</span>
+              <span class="time-pill">TBC</span>
+            </div>
+            <div class="event-body">
+              <div class="event-header">
+                <a href="https://www.wembleystadium.com/events/2027/Harry-Styles" target="_blank" rel="noopener noreferrer">Harry Styles</a>
+                <span class="badge">Concerts</span>
+                <span class="badge badge-soldout">Sold out</span>
+              </div>
+              <p class="event-desc">Together Together</p>
+            </div>
+          </li>
+          <li>
+            <div class="event-date">
+              <span class="date-main">Thu, 02 Sep 2027</span>
+              <span class="time-pill">TBC</span>
+            </div>
+            <div class="event-body">
+              <div class="event-header">
+                <a href="https://www.wembleystadium.com/events/2027/Sam-Fender" target="_blank" rel="noopener noreferrer">Sam Fender</a>
+                <span class="badge">Concerts</span>
+                
+              </div>
+              <p class="event-desc">Proper Massive Stadium Tour &#x27;27</p>
+            </div>
+          </li>
+          <li>
+            <div class="event-date">
+              <span class="date-main">Thu, 09 Sep 2027</span>
+              <span class="time-pill">TBC</span>
+            </div>
+            <div class="event-body">
+              <div class="event-header">
+                <a href="https://www.wembleystadium.com/events/2027/Foo-Fighters" target="_blank" rel="noopener noreferrer">Foo Fighters</a>
+                <span class="badge">Concerts</span>
+                
+              </div>
+              <p class="event-desc">Take Cover Tour 2027</p>
+            </div>
+          </li>
+          <li>
+            <div class="event-date">
+              <span class="date-main">Sat, 11 Sep 2027</span>
+              <span class="time-pill">TBC</span>
+            </div>
+            <div class="event-body">
+              <div class="event-header">
+                <a href="https://www.wembleystadium.com/events/2027/Foo-Fighters" target="_blank" rel="noopener noreferrer">Foo Fighters</a>
+                <span class="badge">Concerts</span>
+                
+              </div>
+              <p class="event-desc">Take Cover Tour 2027</p>
+            </div>
+          </li>
+      </ul>
+    </section>
+
+    <footer>
+      Event data sourced from <a href="https://www.wembleystadium.com/events" target="_blank" rel="noopener noreferrer">wembleystadium.com/events</a>.
+      Refreshed automatically every 6 hours via GitHub Actions.
+    </footer>
+  </main>
+
+  <script>
+    (function () {
+      var icsUrl = new URL("wembley-events.ics", window.location.href).href;
+      var webcalUrl = icsUrl.replace(/^https?:\/\//i, "webcal://");
+      document.getElementById("feed-url").textContent = icsUrl;
+      if (/^https?:/i.test(window.location.protocol)) {
+        document.getElementById("apple-sub").href = webcalUrl;
+        document.getElementById("google-sub").href =
+          "https://calendar.google.com/calendar/r?cid=" + encodeURIComponent(webcalUrl);
+      }
+      var copyBtn = document.getElementById("copy-btn");
+      copyBtn.addEventListener("click", function () {
+        navigator.clipboard.writeText(icsUrl).then(function () {
+          copyBtn.textContent = "Copied!";
+          setTimeout(function () { copyBtn.textContent = "Copy URL"; }, 1800);
+        });
+      });
+    })();
+  </script>
+</body>
+</html>
