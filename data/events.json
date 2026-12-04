@@ -45,11 +45,11 @@
       "category": "Football",
       "event_url": "https://www.wembleystadium.com/events/2027/England-v-Norway",
       "ticket_label": "OFF SALE",
-      "ticket_url": "https://ticketing.wembleystadium.com/performance/5c6678ee-9335-48f4-9e41-a16a73fc2643",
+      "ticket_url": "",
       "sold_out": false,
-      "sequence": 2,
+      "sequence": 3,
       "first_seen": "2026-11-25T23:15:54Z",
-      "last_updated": "2026-12-01T02:18:36Z",
+      "last_updated": "2026-12-04T07:58:54Z",
       "missed_scrapes": 0
     },
     "6650f595-07a1-4189-9456-dc491b280ce7": {
