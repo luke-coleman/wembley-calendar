@@ -44,12 +44,12 @@
       "description": "England will play against Norway in the UEFA Nations League quarter-final",
       "category": "Football",
       "event_url": "https://www.wembleystadium.com/events/2027/England-v-Norway",
-      "ticket_label": "OFF SALE",
+      "ticket_label": "COMING SOON",
       "ticket_url": "",
       "sold_out": false,
-      "sequence": 3,
+      "sequence": 4,
       "first_seen": "2026-11-25T23:15:54Z",
-      "last_updated": "2026-12-04T07:58:54Z",
+      "last_updated": "2026-12-04T20:55:24Z",
       "missed_scrapes": 0
     },
     "6650f595-07a1-4189-9456-dc491b280ce7": {
