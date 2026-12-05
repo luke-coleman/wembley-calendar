@@ -14,22 +14,20 @@ REFRESH-INTERVAL;VALUE=DURATION:PT6H
 X-PUBLISHED-TTL:PT6H
 BEGIN:VEVENT
 UID:e4cd2906-207b-4efa-a813-7a91442bcb05@wembleystadium.com
-DTSTAMP:20261125T231554Z
+DTSTAMP:20261205T203515Z
 DTSTART;VALUE=DATE:20261205
 DTEND;VALUE=DATE:20261206
 SUMMARY:Wembley: England v Ukraine (17:30)
 LOCATION:Wembley Stadium\, London HA9 0WS\, UK
 DESCRIPTION:The 2025 European champions will meet Ukraine under the arch on
-  Saturday 5 December 2026\n\nStart Time: 17:30 (UK)\nCategory: Football\nB
- uy Tickets: https://ticketing.wembleystadium.com/performance/f8ef63a3-c85a
- -41db-a41d-ca1876997fa7\nMore Info: https://www.wembleystadium.com/events/
- 2026/England-Women-v-Ukraine\nSource: https://www.wembleystadium.com/event
- s
+  Saturday 5 December 2026\n\nStart Time: 17:30 (UK)\nCategory: Football\nM
+ ore Info: https://www.wembleystadium.com/events/2026/England-Women-v-Ukrai
+ ne\nSource: https://www.wembleystadium.com/events
 URL:https://www.wembleystadium.com/events/2026/England-Women-v-Ukraine
 CATEGORIES:Football
 TRANSP:TRANSPARENT
 STATUS:CONFIRMED
-SEQUENCE:0
+SEQUENCE:1
 END:VEVENT
 BEGIN:VEVENT
 UID:2fc10e46-f6ad-47d3-ba23-2b3be7f50c38@wembleystadium.com

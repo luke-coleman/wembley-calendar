@@ -10,12 +10,12 @@
       "description": "The 2025 European champions will meet Ukraine under the arch on Saturday 5 December 2026",
       "category": "Football",
       "event_url": "https://www.wembleystadium.com/events/2026/England-Women-v-Ukraine",
-      "ticket_label": "Buy Tickets",
-      "ticket_url": "https://ticketing.wembleystadium.com/performance/f8ef63a3-c85a-41db-a41d-ca1876997fa7",
+      "ticket_label": "",
+      "ticket_url": "",
       "sold_out": false,
-      "sequence": 0,
+      "sequence": 1,
       "first_seen": "2026-11-25T23:15:54Z",
-      "last_updated": "2026-11-25T23:15:54Z",
+      "last_updated": "2026-12-05T20:35:15Z",
       "missed_scrapes": 0
     },
     "2fc10e46-f6ad-47d3-ba23-2b3be7f50c38": {
