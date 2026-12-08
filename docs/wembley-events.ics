@@ -30,6 +30,23 @@ STATUS:CONFIRMED
 SEQUENCE:1
 END:VEVENT
 BEGIN:VEVENT
+UID:6338d23c-2f88-46c3-a284-dc8ef0bf5069@wembleystadium.com
+DTSTAMP:20261208T020815Z
+DTSTART;VALUE=DATE:20270306
+DTEND;VALUE=DATE:20270307
+SUMMARY:Wembley: England v France (12:30)
+LOCATION:Wembley Stadium\, London HA9 0WS\, UK
+DESCRIPTION:The 2025 European champions will meet France under the arch on 
+ Saturday 6 March 2027\n\nStart Time: 12:30 (UK)\nCategory: Football\nStatu
+ s: Coming Soon\nMore Info: https://www.wembleystadium.com/events/2027/Engl
+ and-Women-v-France\nSource: https://www.wembleystadium.com/events
+URL:https://www.wembleystadium.com/events/2027/England-Women-v-France
+CATEGORIES:Football
+TRANSP:TRANSPARENT
+STATUS:CONFIRMED
+SEQUENCE:0
+END:VEVENT
+BEGIN:VEVENT
 UID:2fc10e46-f6ad-47d3-ba23-2b3be7f50c38@wembleystadium.com
 DTSTAMP:20261125T231554Z
 DTSTART;VALUE=DATE:20270321
@@ -48,20 +65,21 @@ SEQUENCE:0
 END:VEVENT
 BEGIN:VEVENT
 UID:9d0391cc-9a5a-44d0-a457-b6e45b9895d5@wembleystadium.com
-DTSTAMP:20261204T205524Z
+DTSTAMP:20261208T020815Z
 DTSTART;VALUE=DATE:20270330
 DTEND;VALUE=DATE:20270331
 SUMMARY:Wembley: England v Norway (19:45)
 LOCATION:Wembley Stadium\, London HA9 0WS\, UK
 DESCRIPTION:England will play against Norway in the UEFA Nations League qua
- rter-final\n\nStart Time: 19:45 (UK)\nCategory: Football\nStatus: Coming S
- oon\nMore Info: https://www.wembleystadium.com/events/2027/England-v-Norwa
- y\nSource: https://www.wembleystadium.com/events
+ rter-final\n\nStart Time: 19:45 (UK)\nCategory: Football\nOff Sale: https:
+ //ticketing.wembleystadium.com/performance/5c6678ee-9335-48f4-9e41-a16a73f
+ c2643\nMore Info: https://www.wembleystadium.com/events/2027/England-v-Nor
+ way\nSource: https://www.wembleystadium.com/events
 URL:https://www.wembleystadium.com/events/2027/England-v-Norway
 CATEGORIES:Football
 TRANSP:TRANSPARENT
 STATUS:CONFIRMED
-SEQUENCE:4
+SEQUENCE:5
 END:VEVENT
 BEGIN:VEVENT
 UID:6650f595-07a1-4189-9456-dc491b280ce7@wembleystadium.com

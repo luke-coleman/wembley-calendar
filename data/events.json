@@ -18,6 +18,23 @@
       "last_updated": "2026-12-05T20:35:15Z",
       "missed_scrapes": 0
     },
+    "6338d23c-2f88-46c3-a284-dc8ef0bf5069": {
+      "id": "6338d23c-2f88-46c3-a284-dc8ef0bf5069",
+      "event_id": "2272c557-3ba6-4cfe-b9ea-dbebc181fdc7",
+      "date": "2027-03-06",
+      "time": "12:30",
+      "title": "England v France",
+      "description": "The 2025 European champions will meet France under the arch on Saturday 6 March 2027",
+      "category": "Football",
+      "event_url": "https://www.wembleystadium.com/events/2027/England-Women-v-France",
+      "ticket_label": "COMING SOON",
+      "ticket_url": "",
+      "sold_out": false,
+      "sequence": 0,
+      "first_seen": "2026-12-08T02:08:15Z",
+      "last_updated": "2026-12-08T02:08:15Z",
+      "missed_scrapes": 0
+    },
     "2fc10e46-f6ad-47d3-ba23-2b3be7f50c38": {
       "id": "2fc10e46-f6ad-47d3-ba23-2b3be7f50c38",
       "event_id": "871052ad-c675-4804-a5a2-cfae62658608",
@@ -44,12 +61,12 @@
       "description": "England will play against Norway in the UEFA Nations League quarter-final",
       "category": "Football",
       "event_url": "https://www.wembleystadium.com/events/2027/England-v-Norway",
-      "ticket_label": "COMING SOON",
-      "ticket_url": "",
+      "ticket_label": "OFF SALE",
+      "ticket_url": "https://ticketing.wembleystadium.com/performance/5c6678ee-9335-48f4-9e41-a16a73fc2643",
       "sold_out": false,
-      "sequence": 4,
+      "sequence": 5,
       "first_seen": "2026-11-25T23:15:54Z",
-      "last_updated": "2026-12-04T20:55:24Z",
+      "last_updated": "2026-12-08T02:08:15Z",
       "missed_scrapes": 0
     },
     "6650f595-07a1-4189-9456-dc491b280ce7": {
