@@ -28,11 +28,11 @@
       "category": "Football",
       "event_url": "https://www.wembleystadium.com/events/2027/England-Women-v-France",
       "ticket_label": "Buy Tickets",
-      "ticket_url": "https://www.ticketmaster.co.uk/event/23006588FAF213CF?did=lionesses",
+      "ticket_url": "https://www.ticketmaster.co.uk/event/23006588FAF213CF?did=england",
       "sold_out": false,
-      "sequence": 1,
+      "sequence": 2,
       "first_seen": "2026-12-08T02:08:15Z",
-      "last_updated": "2026-12-14T14:17:34Z",
+      "last_updated": "2026-12-16T21:08:07Z",
       "missed_scrapes": 0
     },
     "2fc10e46-f6ad-47d3-ba23-2b3be7f50c38": {

@@ -31,21 +31,21 @@ SEQUENCE:1
 END:VEVENT
 BEGIN:VEVENT
 UID:6338d23c-2f88-46c3-a284-dc8ef0bf5069@wembleystadium.com
-DTSTAMP:20261214T141734Z
+DTSTAMP:20261216T210807Z
 DTSTART;VALUE=DATE:20270306
 DTEND;VALUE=DATE:20270307
 SUMMARY:Wembley: England v France (12:30)
 LOCATION:Wembley Stadium\, London HA9 0WS\, UK
 DESCRIPTION:The 2025 European champions will meet France under the arch on 
  Saturday 6 March 2027\n\nStart Time: 12:30 (UK)\nCategory: Football\nBuy T
- ickets: https://www.ticketmaster.co.uk/event/23006588FAF213CF?did=lionesse
- s\nMore Info: https://www.wembleystadium.com/events/2027/England-Women-v-F
- rance\nSource: https://www.wembleystadium.com/events
+ ickets: https://www.ticketmaster.co.uk/event/23006588FAF213CF?did=england\
+ nMore Info: https://www.wembleystadium.com/events/2027/England-Women-v-Fra
+ nce\nSource: https://www.wembleystadium.com/events
 URL:https://www.wembleystadium.com/events/2027/England-Women-v-France
 CATEGORIES:Football
 TRANSP:TRANSPARENT
 STATUS:CONFIRMED
-SEQUENCE:1
+SEQUENCE:2
 END:VEVENT
 BEGIN:VEVENT
 UID:2fc10e46-f6ad-47d3-ba23-2b3be7f50c38@wembleystadium.com
